@@ -1,0 +1,2 @@
+# https-github.com-username-breathe-esg-assignment
+# Carbon Pipeline &amp; Dashboard  Full-stack Django/React prototype for multi-tenant ESG data ingestion, normalization, and review.  - **Live App:** [Insert Link] - **API:** [Insert Link]  ## Handled Sources 1. **SAP (Scope 1):** Flat-file/German header parsing. 2. **Utility (Scope 2):** Pro-rated billing cycles. 3. **Travel (Scope 3):** IATA-based di
